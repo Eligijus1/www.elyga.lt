@@ -63,18 +63,12 @@ a:hover {
   left: 0;
 }
 
-/* Viršutinė juosta: tamsus fonas su įstrižomis plokštumomis */
+/* Viršutinė juosta: tamsus fonas su įstrižomis plokštumomis.
+   Logotipas kairėje, meniu dešinėje. */
 .hero {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: clamp(200px, 26vh, 300px);
-  padding: 4rem 1.5rem 2.25rem;
+  padding: 1.1rem 1.5rem 1.2rem;
   overflow: hidden;
   color: #fff;
-  text-align: center;
   background-color: var(--slate);
   background-image:
     linear-gradient(122deg, rgba(0, 0, 0, 0.17) 0, rgba(0, 0, 0, 0.17) 13%, transparent 13.1%),
@@ -83,15 +77,20 @@ a:hover {
     linear-gradient(238deg, rgba(255, 255, 255, 0.035) 0, rgba(255, 255, 255, 0.035) 34%, transparent 34.1%);
 }
 
-.nav {
-  position: absolute;
-  top: 1.1rem;
-  left: 0;
-  right: 0;
+.hero__inner {
   display: flex;
-  justify-content: center;
-  gap: 1.75rem;
-  padding: 0 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  max-width: 62rem;
+  margin: 0 auto;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
   font-size: 0.95rem;
 }
 
@@ -117,11 +116,14 @@ a:hover {
 }
 
 .logo {
+  display: block;
   margin: 0;
-  font-size: clamp(3rem, 6vw, 4.75rem);
+  color: #fff;
+  font-size: 2.75rem;
   font-weight: 300;
   line-height: 1;
   letter-spacing: 0.01em;
+  text-decoration: none;
 }
 
 .logo__l {
@@ -130,10 +132,11 @@ a:hover {
 }
 
 .hero__tagline {
-  margin: 0.6rem 0 0;
-  color: rgba(255, 255, 255, 0.86);
-  font-size: clamp(1rem, 1.9vw, 1.25rem);
+  margin: 0.35rem 0 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.85rem;
   font-weight: 300;
+  line-height: 1.3;
   letter-spacing: 0.04em;
 }
 
@@ -348,9 +351,13 @@ p {
     padding: 1.5rem 1.25rem;
   }
 
+  .hero {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
   .nav {
-    gap: 0.9rem;
-    padding: 0 0.75rem;
+    gap: 0.25rem 0.9rem;
     font-size: 0.9rem;
   }
 
