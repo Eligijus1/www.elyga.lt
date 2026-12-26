@@ -309,6 +309,19 @@ p {
   text-transform: uppercase;
 }
 
+.project__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project__tags .tag {
+  margin-bottom: 0;
+}
+
 /* Kontaktai */
 .contact {
   font-size: 1.3rem;
