@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>eLyga – informacinės sistemos verslui: ERP, CRM, integracijos</title>
   <meta name="description" content="Kuriu, jungiu ir prižiūriu informacines sistemas verslui: ERP, CRM, integracijos, senų sistemų atnaujinimas, serveriai. Patirtis nuo 2001 m., Šiauliai.">
-  <meta name="theme-color" content="#232a30">
+  <meta name="theme-color" content="#0b0d0e">
   <meta name="msvalidate.01" content="039E538A513F04D48F69BDF06C8399C7">
 
   <link rel="canonical" href="https://www.elyga.lt/">
@@ -20,7 +20,7 @@
   <meta property="og:url" content="https://www.elyga.lt/">
   <meta property="og:locale" content="lt_LT">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:image" content="https://www.elyga.lt/img/og-lt.png">
+  <meta property="og:image" content="https://www.elyga.lt/img/og-lt.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="eLyga – informacinės sistemos verslui">
@@ -28,7 +28,7 @@
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
 
   <script type="application/ld+json">
   {
@@ -44,90 +44,124 @@
 <body>
   <a class="skip" href="#turinys">Pereiti prie turinio</a>
 
-  <header class="bar">
-    <div class="wrap bar__inner">
+  <header>
+    <nav class="nav" aria-label="Pagrindinis meniu">
       <a class="logo" href="./" aria-label="eLyga">e<b>L</b>yga</a>
-      <nav class="nav" aria-label="Pagrindinis meniu">
+      <span class="nav__links">
         <a href="#apie">Apie</a>
         <a href="#paslaugos">Ką darau</a>
         <a href="#darbai">Darbai</a>
         <a href="#kontaktai">Kontaktai</a>
-        <a class="nav__lang" href="en/" lang="en" hreflang="en" title="English version">EN</a>
-      </nav>
-    </div>
+      </span>
+      <a class="nav__lang" href="en/" lang="en" hreflang="en" title="English version">EN</a>
+    </nav>
   </header>
 
   <main id="turinys">
     <div class="hero">
-      <div class="wrap hero__inner">
-        <p class="hero__eyebrow">Informacinės sistemos verslui</p>
-        <h1>Kuriu, jungiu ir prižiūriu <strong>informacines sistemas verslui</strong></h1>
-        <p class="hero__lead">Nuo vidinės įmonės sistemos iki jos ryšių su klientais, partneriais ir kitomis programomis.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="mailto:eligijus.stugys@gmail.com">Parašykite</a>
-          <a class="btn btn--ghost" href="#darbai">Peržiūrėti darbus</a>
-        </div>
-      </div>
-    </div>
+      <img class="hero__photo" src="img/ezeras-sutemos.webp" alt="" width="1344" height="653" fetchpriority="high">
+      <div class="wrap">
+        <div class="hero__inner">
+          <div>
+            <p class="label">Informacinės sistemos verslui</p>
+            <h1>Kuriu, jungiu ir prižiūriu <em>informacines sistemas verslui</em></h1>
+            <p class="hero__lead">Nuo vidinės įmonės sistemos iki jos ryšių su klientais, partneriais ir kitomis programomis.</p>
+            <div class="actions">
+              <a class="btn" href="mailto:eligijus.stugys@gmail.com">Parašykite
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link" href="#darbai">Peržiūrėti darbus</a>
+            </div>
+          </div>
 
-    <div class="wrap">
-      <ul class="facts">
-        <li><strong>Nuo 2001 m.</strong>kuriu informacines sistemas</li>
-        <li><strong>4 šalys</strong>Lietuva, Norvegija, JAV, Japonija</li>
-        <li><strong>ERP, CRM, logistika</strong>pagrindinės sritys</li>
-      </ul>
+          <div class="glass" role="img" aria-label="Schema: klientai, partneriai ir darbuotojai naudojasi formomis, portalais ir vidine sistema, o ji sujungta su apskaita, sandėliu, vežėjais ir partnerių sistemomis. Visa tai veikia prižiūrimuose serveriuose.">
+            <div class="diagram__cols" aria-hidden="true">
+              <div class="diagram__col diagram__col--in">
+                <p class="diagram__cap">Kas naudojasi</p>
+                <div class="node">Klientai</div>
+                <div class="node">Partneriai</div>
+                <div class="node">Darbuotojai</div>
+              </div>
+              <div class="diagram__col diagram__col--own">
+                <p class="diagram__cap">Ką kuriu</p>
+                <div class="node node--own">Formos ir portalai</div>
+                <div class="node node--core"><span>Vidinė sistema<small>ERP, CRM, užsakymai, bylos, dokumentai</small></span></div>
+                <div class="node node--own">Automatizavimas</div>
+              </div>
+              <div class="diagram__col diagram__col--out">
+                <p class="diagram__cap">Su kuo sujungiu</p>
+                <div class="node">Apskaita</div>
+                <div class="node">Sandėlis</div>
+                <div class="node">Vežėjai</div>
+                <div class="node">Partnerių sistemos</div>
+              </div>
+            </div>
+            <p class="diagram__base" aria-hidden="true">Serveriai · atsarginės kopijos · stebėjimas</p>
+          </div>
+        </div>
+
+        <ul class="facts">
+          <li><strong>Nuo 2001 m.</strong>kuriu informacines sistemas</li>
+          <li><strong>4 šalys</strong>Lietuva, Norvegija, JAV, Japonija</li>
+          <li><strong>ERP, CRM, logistika</strong>pagrindinės sritys</li>
+        </ul>
+      </div>
     </div>
 
     <section class="section" id="apie">
-      <div class="wrap split">
-        <h2>Apie</h2>
-        <div class="prose">
-          <p class="lead">Informacines sistemas kuriu nuo 2001 metų. Daugiausia dirbau su ERP, CRM, logistikos ir tiekimo sistemomis įmonėms Lietuvoje, Norvegijoje, JAV ir Japonijoje.</p>
+      <div class="wrap about">
+        <div>
+          <p class="label">Apie</p>
+          <h2>Informacines sistemas kuriu <em>nuo 2001 metų.</em></h2>
+          <p>Daugiausia dirbau su ERP, CRM, logistikos ir tiekimo sistemomis įmonėms Lietuvoje, Norvegijoje, JAV ir Japonijoje.</p>
           <p>Dirbu su visa grandine: išsiaiškinu poreikius, suprojektuoju architektūrą, programuoju, diegiu į serverius ir prižiūriu.</p>
         </div>
+        <img class="photo" src="img/papartynas.webp" alt="Paparčiai miške" width="1200" height="583" loading="lazy">
       </div>
     </section>
 
-    <section class="section section--mist" id="paslaugos">
+    <section class="section section--tight" id="paslaugos">
       <div class="wrap">
+        <p class="label">Paslaugos</p>
         <h2>Ką darau</h2>
-        <div class="cards">
-          <article class="card">
+        <ul class="rows">
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
             <h3>Vidinės verslo sistemos</h3>
             <p>ERP, CRM, užsakymų, bylų ir dokumentų valdymo sistemos, pritaikytos konkrečios įmonės darbo eigai.</p>
-          </article>
-          <article class="card">
+          </li>
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
             <h3>Formos ir portalai klientams</h3>
             <p>Paraiškų formos, užsakymų ir savitarnos puslapiai, susieti su vidine sistema, kad duomenų nereikėtų perrašinėti ranka.</p>
-          </article>
-          <article class="card">
+          </li>
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><path d="M9 12h6"/></svg>
             <h3>Integracijos</h3>
             <p>Sujungiu sistemas tarpusavyje ir su išorinėmis: apskaita, sandėliu, vežėjais ir partnerių sistemomis.</p>
-          </article>
-          <article class="card">
+          </li>
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 4.5V8h3.5M4 13a8 8 0 0 0 14.9 3M20 19.5V16h-3.5"/></svg>
             <h3>Senų sistemų atnaujinimas</h3>
             <p>Peržiūriu seną sistemą, sutvarkau saugumą ir patikimumą, perkeliu ją į naujus serverius taip, kad darbas nesustotų.</p>
-          </article>
-          <article class="card">
+          </li>
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
             <h3>Serveriai ir priežiūra</h3>
             <p>Diegimas, atsarginės kopijos, stebėjimas ir pagalba, kai kas nors neveikia.</p>
-          </article>
-          <article class="card">
+          </li>
+          <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg>
             <h3>Automatizavimas</h3>
             <p>Mažiau rankinio darbo: dokumentų generavimas, priminimai, ataskaitos ir AI įrankiai ten, kur jie tikrai padeda.</p>
-          </article>
-        </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" id="darbai">
+    <section class="section section--tight" id="darbai">
       <div class="wrap">
+        <p class="label">Projektai</p>
         <h2>Darbai</h2>
         <div class="projects">
           <article class="project">
@@ -135,19 +169,17 @@
               <h3>Baltnet Claims</h3>
               <p class="project__meta">Jungtinė Karalystė · <a href="https://baltnetclaims.co.uk/" rel="noopener">baltnetclaims.co.uk</a></p>
             </header>
-            <div class="project__body">
-              <p>Įmonė padeda žmonėms gauti kompensacijas po nelaimingų atsitikimų darbe, kelyje ir viešose vietose. Jai sukūriau ir viešąją, ir vidinę sistemos dalį.</p>
-              <div class="parts">
-                <div class="part">
-                  <span class="tag">Frontend</span>
-                  <h4>Paraiškos forma klientams</h4>
-                  <p>Daugiažingsnė internetinė paraiškos forma lietuvių, anglų ir rusų kalbomis, įterpta į įmonės svetainę. Užpildyta paraiška iš karto patenka į vidinę sistemą.</p>
-                </div>
-                <div class="part">
-                  <span class="tag">Backend</span>
-                  <h4>Vidinė sistema darbuotojams</h4>
-                  <p>Klientų ir bylų valdymas, bylos eigos etapai, dokumentų saugojimas ir generavimas iš šablonų, laiškai, užduotys, automatiniai priminimai ir ataskaitos.</p>
-                </div>
+            <p class="project__intro">Įmonė padeda žmonėms gauti kompensacijas po nelaimingų atsitikimų darbe, kelyje ir viešose vietose. Jai sukūriau ir viešąją, ir vidinę sistemos dalį.</p>
+            <div class="parts">
+              <div class="part">
+                <span class="part__label">Frontend</span>
+                <h4>Paraiškos forma klientams</h4>
+                <p>Daugiažingsnė internetinė paraiškos forma lietuvių, anglų ir rusų kalbomis, įterpta į įmonės svetainę. Užpildyta paraiška iš karto patenka į vidinę sistemą.</p>
+              </div>
+              <div class="part">
+                <span class="part__label">Backend</span>
+                <h4>Vidinė sistema darbuotojams</h4>
+                <p>Klientų ir bylų valdymas, bylos eigos etapai, dokumentų saugojimas ir generavimas iš šablonų, laiškai, užduotys, automatiniai priminimai ir ataskaitos.</p>
               </div>
             </div>
           </article>
@@ -157,14 +189,12 @@
               <h3>Sutura</h3>
               <p class="project__meta">Šiauliai · <a href="https://www.sutura.lt/" rel="noopener">sutura.lt</a></p>
             </header>
-            <div class="project__body">
-              <p>Siuvimo įmonė Šiauliuose. Jai sukūriau vidines sistemas užsakymams valdyti ir gamybai planuoti.</p>
-              <ul class="tags">
-                <li class="tag">ERP</li>
-                <li class="tag">Užsakymų valdymas</li>
-                <li class="tag">Gamybos planavimas</li>
-              </ul>
-            </div>
+            <p class="project__intro">Siuvimo įmonė Šiauliuose. Jai sukūriau vidines sistemas užsakymams valdyti ir gamybai planuoti.</p>
+            <ul class="tags">
+              <li>ERP</li>
+              <li>Užsakymų valdymas</li>
+              <li>Gamybos planavimas</li>
+            </ul>
           </article>
 
           <article class="project">
@@ -172,19 +202,17 @@
               <h3>MAKE</h3>
               <p class="project__meta">Savas produktas, dar kuriamas · <a href="https://make.elyga.lt/" rel="noopener">make.elyga.lt</a></p>
             </header>
-            <div class="project__body">
-              <p>Portalas tiems, kas mėgsta ar turi pasigaminti daiktus patys, užuot pirkę. Detalę susikuri tiesiai naršyklėje, o jei reikia, kad ji būtų pagaminta ir pristatyta, dėl to susitariama atskirai.</p>
-              <div class="parts">
-                <div class="part">
-                  <span class="tag">Frontend</span>
-                  <h4>Detalių kūrimas naršyklėje</h4>
-                  <p>Brėžiniai lazeriniam pjovimui ir 3D modeliai aprašomi kodu su parametrais, iš karto matomi ekrane ir atsisiunčiami gamybai tinkamais formatais (SVG, PNG, STL, 3MF, OBJ, DXF). Yra pavyzdžių biblioteka, lietuvių ir anglų kalbos.</p>
-                </div>
-                <div class="part">
-                  <span class="tag">Backend</span>
-                  <h4>Portalas ir administravimas</h4>
-                  <p>Naudotojų registracija ir prisijungimas, projektų saugojimas, projektų būsenos ir administravimo sąsaja.</p>
-                </div>
+            <p class="project__intro">Portalas tiems, kas mėgsta ar turi pasigaminti daiktus patys, užuot pirkę. Detalę susikuri tiesiai naršyklėje, o jei reikia, kad ji būtų pagaminta ir pristatyta, dėl to susitariama atskirai.</p>
+            <div class="parts">
+              <div class="part">
+                <span class="part__label">Frontend</span>
+                <h4>Detalių kūrimas naršyklėje</h4>
+                <p>Brėžiniai lazeriniam pjovimui ir 3D modeliai aprašomi kodu su parametrais, iš karto matomi ekrane ir atsisiunčiami gamybai tinkamais formatais (SVG, PNG, STL, 3MF, OBJ, DXF). Yra pavyzdžių biblioteka, lietuvių ir anglų kalbos.</p>
+              </div>
+              <div class="part">
+                <span class="part__label">Backend</span>
+                <h4>Portalas ir administravimas</h4>
+                <p>Naudotojų registracija ir prisijungimas, projektų saugojimas, projektų būsenos ir administravimo sąsaja.</p>
               </div>
             </div>
           </article>
@@ -193,17 +221,15 @@
     </section>
 
     <section class="contact" id="kontaktai">
+      <img class="contact__photo" src="img/ezeras-saulelydis.webp" alt="" width="1344" height="653" loading="lazy">
       <div class="wrap">
-        <h2>Kontaktai</h2>
-        <p class="lead">Turite seną sistemą, kurią reikia sutvarkyti, ar idėją naujai? Parašykite.</p>
+        <p class="label">Kontaktai</p>
+        <h2>Turite seną sistemą, kurią reikia sutvarkyti, ar idėją naujai? <em>Parašykite.</em></h2>
         <a class="contact__mail" href="mailto:eligijus.stugys@gmail.com">eligijus.stugys@gmail.com</a>
+        <p class="footer">© 2026 eLyga · Šiauliai</p>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="wrap">© 2026 eLyga · Šiauliai</div>
-  </footer>
 
 </body>
 </html>
