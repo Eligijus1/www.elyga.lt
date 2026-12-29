@@ -187,10 +187,21 @@ img { display: block; max-width: 100%; }
 /* Skyriai */
 .section { padding: 6rem 0; }
 h2 { margin-top: 1.25rem; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.06; letter-spacing: -0.04em; }
-.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr); gap: 3rem 4rem; align-items: center; }
+/* Apie: papartyno nuotrauka fone, viršuje ir apačioje ištirpstanti į foną, tekstas ant viršaus */
+.about { position: relative; isolation: isolate; overflow: hidden; padding: 9rem 0; }
+.about__photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(to bottom, var(--bg) 0%, rgba(11, 13, 14, 0.4) 26%, rgba(11, 13, 14, 0.4) 74%, var(--bg) 100%),
+    linear-gradient(90deg, rgba(11, 13, 14, 0.86) 0%, rgba(11, 13, 14, 0.6) 45%, rgba(11, 13, 14, 0.2) 100%);
+}
+.about h2 { max-width: 16ch; }
 .about p { max-width: 36rem; margin-top: 1.5rem; color: var(--soft); }
 .about p + p { margin-top: 1rem; }
-.photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--line); border-radius: 16px; filter: brightness(0.82) saturate(0.9); }
 
 /* Ką darau: eilutės su plonomis linijomis */
 .rows { margin: 3rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
@@ -254,7 +265,6 @@ h2 { margin-top: 1.25rem; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.
 @media (max-width: 60rem) {
   .hero__inner { grid-template-columns: 1fr; gap: 2.5rem; min-height: 0; padding-top: 7.5rem; padding-bottom: 3rem; }
   .glass { max-width: 34rem; }
-  .about { grid-template-columns: 1fr; }
   .rows li { grid-template-columns: 2.5rem minmax(0, 1fr); }
   .rows p { grid-column: 2; }
 }
@@ -280,6 +290,7 @@ h2 { margin-top: 1.25rem; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.
   .facts { grid-template-columns: 1fr; }
   .facts li { padding: 1.1rem 0; }
   .section { padding: 4rem 0; }
+  .about { padding: 6rem 0; }
   .project { padding: 1.5rem 1.25rem; }
   .parts { grid-template-columns: 1fr; }
   .contact { padding-top: 5rem; }
